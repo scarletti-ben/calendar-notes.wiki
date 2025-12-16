@@ -1,4 +1,4 @@
 Welcome to the calendar-notes wiki! 
 
 > [!NOTE]
-> Currently there is nothing here, and the `README` is up to date, but this may change in the future!
+> The 'Notes' section was originally from a previous project, and has been added here unabridged for now
